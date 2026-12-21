@@ -1,3 +1,6 @@
+# Rating manipulation
+91.211.118.156:27017
+
 # Use mirrors
 217.156.22.135:27015
 217.156.22.228:27015
@@ -3463,9 +3466,9 @@
 45.235.98.68:27024 # Kicked :"[Pais] Este servidor no acepta conexiones desde tu pais"
 37.230.228.50:27015 # Kicked :"Ваша CS1.6 заражена рекламой!"
 89.253.220.228:27015 # Kicked :"Вы не имеете права входа на этот сервер..."
-5.182.4.101:27067 #   Kicked :"Подмена SteamID запрещена"
-124.223.159.217:27015   Kicked :"您的网络不稳定，建议检查后再进游戏"
-212.73.137.6:27104 #  Kicked :Ki vagy tiltva, nézd meg a konzolod!
-45.235.98.63:27016 #  Kicked :Servidor Lleno.
+5.182.4.101:27067 # Kicked :"Подмена SteamID запрещена"
+124.223.159.217:27015 # Kicked :"您的网络不稳定，建议检查后再进游戏"
+212.73.137.6:27104 # Kicked :Ki vagy tiltva, nézd meg a konzolod!
+45.235.98.63:27016 # Kicked :Servidor Lleno.
 89.221.219.102:27017 # Register at https://discord.******.one/ to connect with NonSteam client.
 95.173.173.38:27015 # [GRAND SURF GAMING] Turkiye'den Baglaniyorsaniz Daha Sonra Tekrar Deneyin, Yurtdisindan Baglanmaya Calisiyorsaniz Bize Ulasin.
